@@ -1,3 +1,25 @@
+my-portfolio/
+├── pages/
+│   ├── index.js          # Accueil
+│   ├── about.js          # À propos
+│   ├── projects.js       # Projets
+│   ├── contact.js        # Contact
+│   └── _app.js           # Configuration globale
+├── components/
+│   ├── Layout.js
+│   ├── Header.js
+│   ├── Navigation.js
+│   └── Footer.js
+├── public/
+│   ├── images/
+│   │   ├── profile.jpg
+│   │   └── project1.jpg
+│   └── favicon.ico
+├── styles/
+│   ├── globals.css
+│   └── components/
+└── next.config.js
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
